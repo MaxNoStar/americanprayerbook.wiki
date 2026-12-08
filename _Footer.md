@@ -1,0 +1,1 @@
+[Open the Daily Office](https://maxnostar.github.io/americanprayerbook/) · [Report a problem](https://github.com/MaxNoStar/americanprayerbook/issues) · [MIT Licence](https://github.com/MaxNoStar/americanprayerbook/blob/main/LICENSE) · This is an independent book of devotion, not an official publication of any church or denomination.
