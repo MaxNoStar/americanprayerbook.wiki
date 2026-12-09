@@ -104,10 +104,12 @@ Advent, "Our King and Saviour draweth nigh", and so through the year.
 
 When hymns are on, a hymn from *The Hymnal, 1916* stands before Benedictus at
 Morning Prayer and before Magnificat at Evening Prayer, with its number, its
-words and its tune. A red-letter day has hymns of its own, as do the days of
-the Blessed Virgin and of the archangels. A memorial keeps the hymns of the
-season, and an ordinary weekday has a morning or an evening hymn. The evening's
-hymn is never the one read that morning. See [The Hymnal](The-Hymnal).
+words and its tune. A red-letter day has hymns of its own. When a saint's own
+collect is said first, the hymn is chosen for the saint, and the days of the
+Blessed Virgin and of the archangels have hymns of their own. Otherwise the
+hymns are of the season, and an ordinary weekday has a morning or an evening
+hymn. The evening's hymn is never the one read that morning. See
+[The Hymnal](The-Hymnal).
 
 ![A hymn before Benedictus](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-hymn.png)
 
@@ -116,10 +118,16 @@ hymn is never the one read that morning. See [The Hymnal](The-Hymnal).
 On the feast of a saint for whom the 1928 book provides a collect, that collect
 is the Collect of the Day, and the lessons and psalms of the feast are read.
 When the devotional kalendar is on, a saint remembered on a day that is not
-already the saint's feast is named beneath the date, and the common collect,
-naming the saint, follows the Collect of the Day.
+already the saint's feast is named beneath the date. Where an older book has
+left a collect for the saint, that collect is said: on an ordinary weekday in
+the place of the Collect of the Day, and on a Sunday after the Sunday's collect.
+Otherwise the common collect, naming the saint, follows the Collect of the Day.
+See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year#where-a-saints-own-collect-is-said)
+for every case.
 
-![The common collect of a saint](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-saint.png)
+![The collect of the Conception said first on a weekday in Advent](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-proper-collect.png)
+
+![St. Lucy's own collect on a Sunday, after the Sunday's](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-saint.png)
 
 At Evening Prayer on the eve of a feast, the collect of the morrow is said, and
 the eves of the great feasts have psalms and lessons of their own.

@@ -31,6 +31,28 @@ The American table is the one carried in Prayer Books from 1945 on, and not the
 table printed in 1928, which was in use only until 1944. The settings say so in
 as many words. See [Lessons, Psalms and Propers](Lessons-Psalms-and-Propers).
 
+## The collects of the devotional kalendar
+
+Ninety of the 117 days of the devotional kalendar have a collect of the saint's
+own. Each was copied from a page image or a printed transcription of one of
+these books, and none was newly translated:
+
+| Book | Days |
+| --- | --- |
+| The Scottish Book of Common Prayer, 1929, in its first printing | The Visitation, the Falling Asleep, the Nativity and the Conception of the Blessed Virgin Mary; St. John before the Latin Gate; the Beheading of St. John Baptist; Patrick, Columba and Ninian |
+| The English Prayer Book of 1928 | Mary Magdalene |
+| *The Sarum Missal in English*, tr. F. E. Warren (London, 1911) | Sixty-four saints of the old English kalendar |
+| *The Anglican Missal* (London, 1921) | Sixteen saints whom Sarum does not keep, most of them added to the Western kalendar after the Middle Ages |
+
+The words are the book's own. Only these things were changed, so that each
+collect is printed as the others in the office are: the first word is set in
+capitals, a space before a colon or a semicolon is closed up, and where the book
+gives only the first words of the ending, or none, the ending is written out in
+full. The other 27 days, among them the Reformers and the saints of the East,
+keep the common collect for a saint's day from the 1928 book. Every day, its
+book and its section are listed in the notes kept with the code. See
+[The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year#where-a-saints-own-collect-is-said).
+
 ## The Bible
 
 | Translation | Source |

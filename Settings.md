@@ -37,7 +37,7 @@ card of its own, marked *Optional*.
 
 | Setting | Choices | Default | What it does |
 | --- | --- | --- | --- |
-| **Devotional kalendar** | Off · On | On | Remembers the saints of the East and the West, the old English black-letter days, and the Reformers and martyrs, with a collect for each. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
+| **Devotional kalendar** | Off · On | On | Remembers the saints of the East and the West, the old English black-letter days, and the Reformers and martyrs, each with the collect an older book has left for the saint, or else the common collect. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
 | **A Reading** | Off · Morning · Evening · Both | Off | A passage from the Fathers, the Reformers or the English divines, read after the Creed. See [Readings for the Office](Readings-for-the-Office) |
 
 ## The office

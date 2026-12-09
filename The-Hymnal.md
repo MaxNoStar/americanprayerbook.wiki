@@ -17,9 +17,15 @@ for today are shown at the top of the Hymns tab, under **Morning Prayer** and
 The hymn is drawn from the section that suits the day:
 
 1. a red-letter day takes a hymn from its own section;
-2. then a day of the Blessed Virgin or of the archangels;
-3. then a saint of the devotional kalendar, where the kalendar is on;
-4. otherwise, the season, or the Morning or Evening hymns.
+2. then, where the devotional kalendar is on and a saint's own collect is said
+   first, a hymn chosen for the saint: for a martyr, a pastor, a teacher of the
+   faith, a missionary, a virgin or holy woman, a monk or friar, another
+   confessor, the Blessed Virgin, or the archangels;
+3. then a day of the Blessed Virgin or of the archangels;
+4. otherwise, the season, or the Morning or Evening hymns. A saint whose
+   collect follows the Collect of the Day keeps these.
+
+From Septuagesima until Easter, no hymn with an Alleluia is chosen for a saint.
 
 Within the section, the hymn changes from day to day through the year, and
 Evening Prayer never repeats the hymn of the morning. At Evening Prayer on the

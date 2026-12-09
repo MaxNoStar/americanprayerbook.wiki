@@ -76,12 +76,46 @@ is on unless it is turned off, adds 118 days: saints of the East and the West,
 the old English black-letter days, and Cranmer, Luther, Calvin and the martyrs
 of the English Reformation.
 
-On such a day the saint is named beneath the date, and the common collect,
+On such a day the saint is named beneath the date. Where an older book has left
+a collect for the saint, that collect is said. Otherwise the common collect,
 naming everyone the day remembers, follows the Collect of the Day. A saint of
 the devotional kalendar never displaces a red-letter feast, and the lessons and
 psalms of the day are unchanged.
 
-![The common collect of a saint of the devotional kalendar](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-saint.png)
+![St. Lucy's own collect on a Sunday, after the Sunday's](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-saint.png)
+
+### Where a saint's own collect is said
+
+| The day | The saint's collect | The hymn |
+| --- | --- | --- |
+| An ordinary weekday | First, in the place of the Collect of the Day. The collects of the season follow it | Chosen for the saint |
+| A Sunday | After the Sunday's collect and the collects of the season | Of the Sunday or the season |
+| A Sunday that is a day of the Blessed Virgin | First. The Sunday's collect and the collects of the season follow it | Of the Blessed Virgin |
+| A weekday with a collect of its own | After the day's collects | Of the day or the season |
+| Evening Prayer on the eve of a Sunday or feast | After the collect of the morrow | Of the morrow |
+
+![The collect of the Conception said first on a weekday in Advent, with the Advent collect after it](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-proper-collect.png)
+
+The weekdays with a collect of their own are Ash Wednesday, the days of Holy
+Week, the Monday and Tuesday in Easter Week and in Whitsun Week, Ascension Day,
+the Ember and Rogation Days, Independence Day, Thanksgiving Day, and a
+red-letter day kept on a weekday, or transferred to one.
+
+The collect is taken from an Anglican book printed before 1931 where one of them
+has it: the English Prayer Book of 1928 or the Scottish Prayer Book of 1929.
+Otherwise it is the collect of the Sarum Missal, in the English of F. E. Warren
+(1911), or, for a saint whom Sarum does not keep, of the Anglican Missal (1921).
+It is given as printed, even where it asks for the saint's prayers. Where a day
+remembers several saints and only one has a collect of its own, the common
+collect for the others follows it. The days of the Conception and of the Falling
+Asleep of the Blessed Virgin take the older collects, which keep to the names
+the kalendar gives those days.
+
+When the saint's collect is said first, the hymn is chosen for the saint: for a
+martyr, a pastor, a teacher of the faith, a missionary, a virgin or holy woman,
+a monk or friar, another confessor, the Blessed Virgin, or the archangels. From
+Septuagesima until Easter, no hymn with an Alleluia is chosen. See
+[The Hymnal](The-Hymnal).
 
 The setting is **Settings → Devotional kalendar**, Off or On. See [Settings](Settings).
 
