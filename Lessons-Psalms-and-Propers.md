@@ -76,6 +76,6 @@ from which the tables appoint a number of lessons.
 
 ## Tips
 
-- The Bible tab shows the day's four lessons together, and its own **1928 · 1662 · 1871** toggle is the same setting as **Daily lessons**: a change in either place is a change in both. See [The Bible](The-Bible).
+- The Bible tab shows the day's four lessons together, and its own row of **American · 1662 · 1871** is the same setting as **Daily lessons**: a change in either place is a change in both. See [The Bible](The-Bible).
 - If a lesson or psalm seems wrong for the day, the tables it comes from are named in [The Texts and Their Sources](The-Texts-and-Their-Sources), and a report is welcome on [the issues page](https://github.com/MaxNoStar/americanprayerbook/issues).
 - The American table, like the 1928 book, sometimes appoints only part of a chapter, such as "Jeremiah 1:4-10, 17-19". The office reads exactly the verses appointed.

@@ -5,7 +5,7 @@ the middle of the screen, at a steady pace. RSVP stands for rapid serial visual
 presentation. The eye stays still and the words come to it, which suits a long
 lesson read on a phone, or a passage read slowly and with attention.
 
-![The reader, in the Parchment colours](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-parchment.png)
+![The reader, in the Parchment colors](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-parchment.png)
 
 ## Where it is found
 
@@ -23,7 +23,7 @@ reader. The Articles of Religion have no reader.
 
 ## The reader
 
-Each word is set with one of its letters in colour, and the word is placed so
+Each word is set with one of its letters in color, and the word is placed so
 that this letter always stands in the same spot, between two short guide
 marks. The eye can then rest on one point and let the words pass.
 
@@ -39,12 +39,12 @@ marks. The eye can then rest on one point and let the words pass.
 | **Play** / **Pause** | Plays or pauses. At the end it reads **Again**, and begins once more |
 | **Next section** | Goes to the start of the next verse or sentence |
 | **200 · 300 · 400 · 500** | The pace, in words a minute. 300 is the default |
-| **Parchment · Night · Lamp** | The colours of the reader |
+| **Parchment · Night · Lamp** | The colors of the reader |
 
 If the reader is playing when the bar is dragged, it pauses while the bar is
 held and plays on when it is let go.
 
-![The reader on a phone, in the Night colours](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-phone.png)
+![The reader on a phone, in the Night colors](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-phone.png)
 
 ## The pace
 
@@ -54,20 +54,20 @@ that ends with a colon or a semicolon, and a little on one that ends with a
 comma. A long word is held a moment longer as well. The reading keeps the
 rhythm of the sentence, and the stops fall where a reader aloud would breathe.
 
-The pace and the colours chosen in the reader are kept, and are the same ones
+The pace and the colors chosen in the reader are kept, and are the same ones
 set under **RSVP reading** in [Settings](Settings).
 
-## The colours
+## The colors
 
-| Colours | What they are |
+| Colors | What they are |
 | --- | --- |
 | **Parchment** (the default) | The book's own page: dark ink on paper, with the letter in red |
 | **Night** | Pale cream on near black, for a dark room before dawn or late at night |
 | **Lamp** | Cream and amber on a warm brown, as by lamplight |
 
-![The reader in the Night colours](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-night.png)
+![The reader in the Night colors](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-night.png)
 
-![The reader in the Lamp colours](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-lamp.png)
+![The reader in the Lamp colors](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rsvp-lamp.png)
 
 ## Keys
 

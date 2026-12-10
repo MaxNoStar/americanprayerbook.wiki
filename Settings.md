@@ -83,10 +83,10 @@ Under these are the **Prayer lists**, *Those for whom prayers are desired* and
 | --- | --- | --- | --- |
 | **Appearance** | Auto · Light · Dark | Auto | Auto follows the device, light by day and dark by night if the device is set so |
 | **RSVP reading** | 200 · 300 · 400 · 500 | 300 | The pace of the one-word reader, in words a minute |
-| | Parchment · Night · Lamp | Parchment | The colours of the reader. See [One Word at a Time](One-Word-at-a-Time) |
+| | Parchment · Night · Lamp | Parchment | The colors of the reader. See [One Word at a Time](One-Word-at-a-Time) |
 
 Below these, three short notes say what the book is, what becomes of the
-preferences, and under what licences the fonts, the code and the texts are
+preferences, and under what licenses the fonts, the code and the texts are
 given. See [Privacy](Privacy) and [About This Book](About-This-Book).
 
 ![The settings panel in the dark](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings-dark.png)

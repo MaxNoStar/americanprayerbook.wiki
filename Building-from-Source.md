@@ -99,7 +99,7 @@ BASE_PATH=/americanprayerbook/ npm run serve
 index.html              the document shell
 src/routes/             one file per URL; navigation lives here
 src/components/         the views: office, bible, hymnal, rosary, rsvp, settings, …
-src/components/ui/      what the views share: sheets, headers, toggles, verses
+src/components/ui/      what the views share: sheets, headers, choices, verses
 src/lib/                how content is fetched, and what is open over the page
 src/lib/office/         the liturgical engine: calendar, lectionary, psalter, office
 src/data/               the texts, as TypeScript modules and JSON

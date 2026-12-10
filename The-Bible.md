@@ -26,7 +26,7 @@ Daily lessons gives the four lessons of the day: the First and Second Lessons at
 Morning Prayer, and the First and Second Lessons at Evening Prayer. Each is
 headed by its reference and followed by the text in full, with the verses
 numbered. The line beneath the title names the table and the translation, as
-*1928 lectionary · King James Version*.
+*American lectionary (Christian year) · King James Version*.
 
 - The arrows on either side of the date move a day back or a day on. Beneath
   the date is the name of the week or the holy day.
@@ -36,7 +36,7 @@ numbered. The line beneath the title names the table and the translation, as
 
 The lessons are the ones the office itself reads on that day, so the proper
 lessons of a Sunday or holy day are given in place of the weekday table. The
-**1928 · 1662 · 1871** row is the same setting as **Daily lessons** in the
+**American · 1662 · 1871** row is the same setting as **Daily lessons** in the
 settings, and a change in either place changes both. See
 [Lessons, Psalms and Propers](Lessons-Psalms-and-Propers).
 

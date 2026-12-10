@@ -33,15 +33,15 @@ settings say the same.
 - **Prayer without a connection.** Once saved, the whole book may be used with
   no signal at all. See [Offline and Updates](Offline-and-Updates).
 
-## The licences
+## The licenses
 
-| Part | Licence |
+| Part | License |
 | --- | --- |
-| The code | The MIT Licence. See the `LICENSE` file in the repository |
-| The prayers, the scriptures, the hymns, the confessions and the Readings | The public domain in the United States. The MIT Licence does not cover them |
+| The code | The MIT License. See the `LICENSE` file in the repository |
+| The prayers, the scriptures, the hymns, the confessions and the Readings | The public domain in the United States. The MIT License does not cover them |
 | The Homilies, as transcribed by EEBO-TCP | Given to the public domain (CC0) |
 | EB Garamond and Source Sans 3 | The SIL Open Font License 1.1 |
-| The libraries the book is built with | Their own licences, each given in full |
+| The libraries the book is built with | Their own licenses, each given in full |
 
 Each build writes `third-party-licenses.txt` beside the book, with the notices
 for the fonts and every library bundled into it. The settings link to it, under
