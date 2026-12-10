@@ -7,10 +7,27 @@ in this browser alone.
 
 ![The settings panel](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings.png)
 
-The panel is in six parts, from top to bottom: the lessons and psalms, two
-optional additions, the text of the office, the appearance, the offline copy,
-and the updates. At the foot is **Open the first-time guide**, which shows the
-guide again.
+The panel begins with **1928 office defaults**, followed by the lessons and
+psalms, two optional additions, the text of the office, the appearance, the
+offline copy, and the updates. At the foot is **Open the first-time guide**,
+which shows the guide again.
+
+## 1928 office defaults
+
+At the top of Settings are two buttons, **Lectionary psalter** and **30-day
+psalter**. Either one sets the office as the 1928 book orders it, and turns off
+the optional additions:
+
+- **Changed:** American (1945) daily lessons, the Coverdale Psalter (`1928 Prayer
+  Book`), 1928 propers with proper psalms on, the full office (shorter office
+  off), either the **Lectionary** or the **30-day** psalm cycle, and
+  **Devotional kalendar**, **A Reading**, **Hymns** and **Marian anthems**
+  turned off.
+- **Left as they were:** the Bible, the Creed (Apostles' or Nicene), what
+  follows the third Collect (The Prayers, The Litany or the Penitential Office),
+  the exhortation, the rubrics, **Said by a lay reader**, the prayer lists, the
+  appearance, the size of the type and the RSVP settings (and the reminders on
+  the Mac).
 
 ## Lessons and psalms
 

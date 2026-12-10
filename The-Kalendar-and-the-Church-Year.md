@@ -58,7 +58,9 @@ The 1928 Table of Fasts is kept, and the heading names the day.
 | **Ember Days** | The Wednesday, Friday and Saturday after the First Sunday in Lent, after Whitsunday, after September 14 and after December 13 | **Ember Day** |
 | **Rogation Days** | The Monday, Tuesday and Wednesday before Ascension Day, which are days of solemn supplication | **Rogation Day** |
 
-Ember Days and Rogation Days have their own collects. On a fast-day morning the
+Ember Days and Rogation Days have their own collects. When a red-letter feast
+falls on an Ember Day, the Ember collect follows the feast's collect in place of
+the week's, followed by any seasonal collect. On a fast-day morning the
 shorter office keeps the Confession. See [The Shorter Office](The-Shorter-Office).
 
 ## Eves
@@ -88,13 +90,13 @@ psalms of the day are unchanged.
 
 | The day | The saint's collect | The hymn |
 | --- | --- | --- |
-| An ordinary weekday | First, in the place of the Collect of the Day. The collects of the season follow it | Chosen for the saint |
+| An ordinary weekday | First, in the place of the Collect of the Day. In Advent, Lent and the octaves, the week's Sunday collect and the seasonal collect both follow it (as they do after a weekday red-letter feast) | Chosen for the saint |
 | A Sunday | After the Sunday's collect and the collects of the season | Of the Sunday or the season |
 | A Sunday that is a day of the Blessed Virgin | First. The Sunday's collect and the collects of the season follow it | Of the Blessed Virgin |
 | A weekday with a collect of its own | After the day's collects | Of the day or the season |
 | Evening Prayer on the eve of a Sunday or feast | After the collect of the morrow | Of the morrow |
 
-![The collect of the Conception said first on a weekday in Advent, with the Advent collect after it](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-proper-collect.png)
+![The collect of the Conception said first on a weekday in Advent, followed by the week's collect and the Advent collect](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-proper-collect.png)
 
 The weekdays with a collect of their own are Ash Wednesday, the days of Holy
 Week, the Monday and Tuesday in Easter Week and in Whitsun Week, Ascension Day,

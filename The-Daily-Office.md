@@ -137,8 +137,17 @@ Collect of the Day: the collect of the first Sunday in Advent through Advent; th
 Christmas, the Epiphany, All Saints and the Ascension through their octaves;
 Ash Wednesday's through Lent until Palm Sunday, and Palm Sunday's until Good
 Friday; Easter Day's through Easter Week, and Whitsunday's through Whitsun
-Week. Ember Days and Rogation Days have their collects as well. See [The Kalendar and the Church
-Year](The-Kalendar-and-the-Church-Year).
+Week. When a leading devotional saint or a weekday red-letter feast falls in one
+of these seasons or octaves after the first week (or in Lent weeks I to V), the
+collect of the week is said between the feast's or saint's collect and the
+seasonal collect. On a feast in the second week of Advent, for example, the
+office says the feast's or saint's collect, then the Second Sunday in Advent,
+then the First Sunday in Advent, followed by the Collects for Peace and for
+Grace (or Aid). Ember Days and Rogation Days have their collects as well. When a
+red-letter feast falls on an Ember Day, the Ember collect follows the feast's
+collect in place of the week's, followed by any seasonal collect, and Evening
+Prayer on the eve of the feast takes the same collects in the same order. See
+[The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year).
 
 ## The rubrics
 
