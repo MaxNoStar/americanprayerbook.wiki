@@ -90,15 +90,15 @@ the public domain (CC0). See
 
 ## The Readings
 
-All 154 Readings are taken from translations or editions published between
-1825 and 1909. 86 were taken from the Christian Classics Ethereal Library
-(ccel.org), and 68 from the Internet Archive (archive.org). Each Reading names
+All 197 Readings are taken from translations or editions published between
+1825 and 1909. 97 were taken from the Christian Classics Ethereal Library
+(ccel.org), and 100 from the Internet Archive (archive.org). Each Reading names
 its translator, its edition and its site at the end.
 
 | Edition | Readings |
 | --- | --- |
 | *A Select Library of the Nicene and Post-Nicene Fathers*, ed. Philip Schaff (New York, 1888–1895) | Augustine, Chrysostom, Leo, Gregory of Nazianzus and Cyril of Jerusalem |
-| D. G. Hubert, *Sundays and Festivals with the Fathers of the Church* (London, 1901) | Ambrose, Augustine, Bede, Gregory the Great, Jerome and Peter Chrysologus |
+| D. G. Hubert, *Sundays and Festivals with the Fathers of the Church* (London, 1901) | Ambrose, Augustine, Bede, Chrysostom, Gregory the Great, Hilary of Poitiers, Jerome and Peter Chrysologus |
 | Calvin Translation Society (Edinburgh, 1845–1849) | Calvin, on the Psalms and on the Gospels |
 | George Horne, *A Commentary on the Book of Psalms* (Glasgow, 1825) | Horne |
 | J. M. Neale and R. F. Littledale, *A Commentary on the Psalms* (London, 1869–1874) | Neale and Littledale |
@@ -106,7 +106,9 @@ its translator, its edition and its site at the end.
 | *Sermons on Several Occasions*, ed. Thomas Jackson (London, 1872) | Wesley |
 | *Sermons for the Christian Year* (Oxford, 1875–1880) | Keble |
 | *Sermons by Hugh Latimer*, Everyman's Library (London, 1906) | Latimer |
-| *Parochial and Plain Sermons* (London, 1869) | Newman |
+| *Parochial and Plain Sermons* (London, 1868–1869) | Newman |
+| *Parochial Sermons* (Oxford, 1878–1886) and *Parochial and Cathedral Sermons* (Oxford, 1882) | Pusey |
+| *Sermons Preached in Sackville College Chapel*, vol. 4 (London, 1882) | Neale |
 | Library of Anglo-Catholic Theology (Oxford, 1841–1843) | Andrewes |
 
 See [Readings for the Office](Readings-for-the-Office).

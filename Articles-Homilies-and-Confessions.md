@@ -15,7 +15,7 @@ The row of buttons at the top of the tab moves between the four parts.
 | **Articles** | Articles of Religion | The Thirty-nine Articles, as established on 12 September 1801 |
 | **Homilies** | Books of Homilies | The thirty-three sermons of the two Books |
 | **Confessions** | Confessions of the Reformation | Six confessions and catechisms |
-| **Readings** | Readings for the Office | 154 passages from the Fathers, the Reformers and the English divines |
+| **Readings** | Readings for the Office | 197 passages from the Fathers, the Reformers and the English divines |
 
 The Readings have their own page: [Readings for the Office](Readings-for-the-Office).
 

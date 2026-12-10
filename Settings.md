@@ -25,9 +25,9 @@ the optional additions:
   turned off.
 - **Left as they were:** the Bible, the Creed (Apostles' or Nicene), what
   follows the third Collect (The Prayers, The Litany or the Penitential Office),
-  the exhortation, the rubrics, **Said by a lay reader**, the prayer lists, the
-  appearance, the size of the type and the RSVP settings (and the reminders on
-  the Mac).
+  the exhortation, the rubrics, **Said by a lay reader**, the reading tradition,
+  the prayer lists, the appearance, the size of the type and the RSVP settings
+  (and the reminders on the Mac).
 
 ## Lessons and psalms
 
@@ -56,6 +56,7 @@ card of its own, marked *Optional*.
 | --- | --- | --- | --- |
 | **Devotional kalendar** | Off · On | On | Remembers the saints of the East and the West, the old English black-letter days, and the Reformers and martyrs, each with the collect an older book has left for the saint, or else the common collect. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
 | **A Reading** | Off · Morning · Evening · Both | Off | A passage from the Fathers, the Reformers or the English divines, read after the Creed. See [Readings for the Office](Readings-for-the-Office) |
+| **Reading tradition** (when A Reading is on) | Traditional · Anglo-Catholic | Traditional | Traditional keeps the Fathers with the Reformers and the classic High Church divines on Sundays and holy days. Anglo-Catholic keeps the Fathers with the Caroline and Oxford divines on those days. On ordinary weekdays both share the same commentaries on the psalms |
 
 ## The office
 
