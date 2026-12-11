@@ -84,8 +84,14 @@ Any other set may be chosen at any time.
 By default the Rosary shows a three-dimensional model of the beads: an Anglican
 rosary with a cross, invitatory bead, four cruciform beads and four weeks of
 seven, or a five-decade rosary with a crucifix, five-bead pendant, centerpiece
-medal and five decades. Any bead may be tapped to jump to its prayer, or dragged
-to move the strand on screen; dragging the background tilts the rosary gently.
+medal and five decades. Moving from the tenth Hail Mary of a decade to the next
+large bead passes through the Glory be and the Fatima prayer on the chain space
+between them, and either the glowing chain space or the large bead ahead may be
+tapped to continue. Choosing any Our Father bead directly begins at that
+mystery, and any bead may be dragged to move the strand on screen; dragging the
+background tilts the rosary gently. On a phone, the prayer sits inside the ring
+when it fits or opens in a sheet when tapped, and pinching or using the zoom
+button glides the prayer to the top and follows each bead along the strand.
 
 Under **Rosary** in [Settings](Settings), the display may be switched between
 **3D beads** and **Classic** (the flat layout). When **3D beads** is chosen,
@@ -98,7 +104,9 @@ Blue, Marble and Silver.
 
 | Control | What it does |
 | --- | --- |
-| Tapping any bead | Moves straight to that bead's prayer (in 3D beads) |
+| Tapping the active bead or glowing chain space | Moves on to the next prayer (in 3D beads) |
+| Tapping the next bead along the strand | Flows in order, including the Glory be and Fatima prayer on the chain between decades |
+| Tapping any Our Father bead directly | Begins at that mystery (in 3D beads) |
 | Dragging a bead or the background | Handles the strand or tilts the rosary gently (in 3D beads) |
 | **Next** and **Prev**, at the foot of the page | Move one bead on or back |
 | *n* **of** *N*, between them | Shows the step and the number of steps in all |
@@ -106,7 +114,10 @@ Blue, Marble and Silver.
 | **Go to** | In the rosaries of five decades, a list of the opening, each mystery and the close, for going straight to any of them |
 | **Start over** (the circular arrow at the top) | Returns to the first bead |
 
-Changing the form or the set returns to the first bead.
+The book remembers your place on this device for each form and set of mysteries
+so that a rosary may be prayed in parts through the day. Finishing the rosary or
+choosing **Start over** clears that place, and on a new day the tab opens on
+that day's mysteries.
 
 ## Keys
 
