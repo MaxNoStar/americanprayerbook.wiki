@@ -1,8 +1,9 @@
 # The Rosary
 
 The **Rosary** tab leads through a rosary one bead at a time, with the prayer
-for each bead and a picture of where it falls. There are three forms: the
-Anglican rosary of thirty-three beads, and two forms of the rosary of five
+for each bead and three-dimensional beads that move and may be handled on
+screen (or the classic flat layout, chosen in Settings). There are three forms:
+the Anglican rosary of thirty-three beads, and two forms of the rosary of five
 decades.
 
 ![The Anglican rosary, in its first week](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rosary-anglican.png)
@@ -78,10 +79,27 @@ When the tab is opened, the set follows the day of the week.
 
 Any other set may be chosen at any time.
 
+## Three-dimensional beads and classic layout
+
+By default the Rosary shows a three-dimensional model of the beads: an Anglican
+rosary with a cross, invitatory bead, four cruciform beads and four weeks of
+seven, or a five-decade rosary with a crucifix, five-bead pendant, centerpiece
+medal and five decades. Any bead may be tapped to jump to its prayer, or dragged
+to move the strand on screen; dragging the background tilts the rosary gently.
+
+Under **Rosary** in [Settings](Settings), the display may be switched between
+**3D beads** and **Classic** (the flat layout). When **3D beads** is chosen,
+Settings also chooses **Bead color** (Blue, Ivory, Garnet, Violet, Forest,
+Walnut, Obsidian or Rose), **Bead finish** (Marble swirled with white, Solid,
+Wood or Pearl), and **Cross and chain** (Silver or Brass). The defaults are
+Blue, Marble and Silver.
+
 ## Moving through the beads
 
 | Control | What it does |
 | --- | --- |
+| Tapping any bead | Moves straight to that bead's prayer (in 3D beads) |
+| Dragging a bead or the background | Handles the strand or tilts the rosary gently (in 3D beads) |
 | **Next** and **Prev**, at the foot of the page | Move one bead on or back |
 | *n* **of** *N*, between them | Shows the step and the number of steps in all |
 | **Begin again** | Takes the place of **Next** at the last bead, and returns to the start |

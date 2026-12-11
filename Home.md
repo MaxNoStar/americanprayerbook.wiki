@@ -58,8 +58,8 @@ the six parts of the book.
 | **The year** | The Church year reckoned for any date, with a devotional kalendar of 118 days |
 | **The Bible** | The King James Version and the World English Bible, both with the Apocrypha |
 | **The Hymnal** | *The Hymnal, 1916*: 563 hymns in 80 sections |
-| **The Rosary** | Anglican, Pre-Trent and Trent |
-| **The library** | The Thirty-nine Articles, 33 Homilies, six confessions of the Reformation, and 197 Readings |
+| **The Rosary** | Anglican, Pre-Trent and Trent, with three-dimensional beads or the classic flat layout |
+| **The library** | The Thirty-nine Articles, 33 Homilies, six confessions of the Reformation, and 212 Readings |
 | **The reader** | Any passage shown one word at a time, at 200 to 500 words a minute |
 | **Offline** | Every text may be saved on the device |
 | **Private** | No account, no analytics and no cookie |

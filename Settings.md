@@ -26,8 +26,8 @@ the optional additions:
 - **Left as they were:** the Bible, the Creed (Apostles' or Nicene), what
   follows the third Collect (The Prayers, The Litany or the Penitential Office),
   the exhortation, the rubrics, **Said by a lay reader**, the reading tradition,
-  the prayer lists, the appearance, the size of the type and the RSVP settings
-  (and the reminders on the Mac).
+  the prayer lists, the appearance, the size of the type, the RSVP settings and
+  the Rosary settings (and the reminders on the Mac).
 
 ## Lessons and psalms
 
@@ -56,7 +56,7 @@ card of its own, marked *Optional*.
 | --- | --- | --- | --- |
 | **Devotional kalendar** | Off · On | On | Remembers the saints of the East and the West, the old English black-letter days, and the Reformers and martyrs, each with the collect an older book has left for the saint, or else the common collect. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
 | **A Reading** | Off · Morning · Evening · Both | Off | A passage from the Fathers, the Reformers or the English divines, read after the Creed. See [Readings for the Office](Readings-for-the-Office) |
-| **Reading tradition** (when A Reading is on) | Traditional · Anglo-Catholic | Traditional | Traditional keeps the Fathers with the Reformers and the classic High Church divines on Sundays and holy days. Anglo-Catholic keeps the Fathers with the Caroline and Oxford divines on those days. On ordinary weekdays both share the same commentaries on the psalms |
+| **Reading tradition** (when A Reading is on) | Traditional · Anglo-Catholic | Traditional | Traditional keeps the Fathers with the Reformers and the classic High Church divines on Sundays and holy days, and keeps Calvin among the weekday psalm commentaries. Anglo-Catholic keeps the Fathers with the Caroline and Oxford divines on Sundays and holy days, and replaces Calvin's weekday psalm commentaries with the Fathers and High Church divines while sharing the rest |
 
 ## The office
 
@@ -76,7 +76,7 @@ card of its own, marked *Optional*.
 Under these are the **Prayer lists**, *Those for whom prayers are desired* and
 *Thanksgivings*. See [Prayer Lists](Prayer-Lists).
 
-## Appearance and the reader
+## Appearance, the reader and the Rosary
 
 ![The appearance settings](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings-appearance.png)
 
@@ -85,6 +85,10 @@ Under these are the **Prayer lists**, *Those for whom prayers are desired* and
 | **Appearance** | Auto · Light · Dark | Auto | Auto follows the device, light by day and dark by night if the device is set so |
 | **RSVP reading** | 200 · 300 · 400 · 500 | 300 | The pace of the one-word reader, in words a minute |
 | | Parchment · Night · Lamp | Parchment | The colors of the reader. See [One Word at a Time](One-Word-at-a-Time) |
+| **Rosary** | 3D beads · Classic | 3D beads | Shows three-dimensional beads that move and may be handled on screen, or the classic flat layout. See [The Rosary](The-Rosary) |
+| *Bead color* (when 3D beads is chosen) | Blue · Ivory · Garnet · Violet · Forest · Walnut · Obsidian · Rose | Blue | The color of the three-dimensional beads |
+| *Bead finish* (when 3D beads is chosen) | Marble · Solid · Wood · Pearl | Marble | Marble swirls the chosen color with white veins; Solid is smooth stone, Wood is carved grain, and Pearl has a soft satin sheen |
+| *Cross and chain* (when 3D beads is chosen) | Silver · Brass | Silver | The metal of the cross, crucifix, centerpiece medal, bead caps and chain |
 
 Below these, three short notes say what the book is, what becomes of the
 preferences, and under what licenses the fonts, the code and the texts are

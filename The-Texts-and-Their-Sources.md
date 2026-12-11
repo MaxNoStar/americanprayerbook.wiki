@@ -90,9 +90,9 @@ the public domain (CC0). See
 
 ## The Readings
 
-All 197 Readings are taken from translations or editions published between
-1825 and 1909. 97 were taken from the Christian Classics Ethereal Library
-(ccel.org), and 100 from the Internet Archive (archive.org). Each Reading names
+All 212 Readings are taken from translations or editions published between
+1825 and 1909. 103 were taken from the Christian Classics Ethereal Library
+(ccel.org), and 109 from the Internet Archive (archive.org). Each Reading names
 its translator, its edition and its site at the end.
 
 | Edition | Readings |

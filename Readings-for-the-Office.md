@@ -2,9 +2,10 @@
 
 A Reading is a passage from the Fathers, the Reformers or the English divines,
 read after the Creed, as in the Office of Readings. It is not part of the 1928
-book, and so it is off until it is chosen in the settings. There are 197
+book, and so it is off until it is chosen in the settings. There are 212
 Readings: 137 homilies on the Gospels of the 94 Sundays and holy days across
-two traditions, and 60 shared commentaries on the Psalms.
+two traditions, and 75 commentaries on the Psalms (45 shared, 15 Traditional
+from Calvin, and 15 Anglo-Catholic from the Fathers and High Church divines).
 
 ![A Reading after the Creed](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-reading.png)
 
@@ -27,19 +28,22 @@ Reading in both.
 ## Reading tradition
 
 Whenever **A Reading** is turned on, **Reading tradition** appears beneath it
-with two choices for Sundays and holy days.
+with two choices.
 
-| Choice | What is read on Sundays and holy days |
+| Choice | What is read |
 | --- | --- |
-| **Traditional** (the default) | The Fathers with the Reformers and the classic High Church divines |
-| **Anglo-Catholic** | The Fathers with the Caroline and Oxford divines |
+| **Traditional** (the default) | The Fathers with the Reformers and the classic High Church divines on Sundays and holy days, and Calvin among the weekday psalm commentaries |
+| **Anglo-Catholic** | The Fathers with the Caroline and Oxford divines on Sundays and holy days, replacing Calvin's weekday psalm commentaries with the Fathers and High Church divines while sharing the rest |
 
 Both traditions share 51 Gospel homilies (50 from the Church Fathers and
-Lancelot Andrewes on the Epiphany) and all 60 weekday commentaries on the
-Psalms. On the other 43 Sundays and holy days, **Traditional** reads Calvin,
-Luther, Wesley or Latimer, while **Anglo-Catholic** reads the Fathers
-(Chrysostom, Gregory the Great, Augustine, Ambrose, Jerome, Bede and Hilary of
-Poitiers) with Andrewes, Keble, Newman, Pusey and Neale.
+Lancelot Andrewes on the Epiphany) and 45 weekday commentaries on the Psalms
+(by Augustine, George Horne, and J. M. Neale and R. F. Littledale). On the
+other 43 Sundays and holy days, **Traditional** reads Calvin, Luther, Wesley or
+Latimer, while **Anglo-Catholic** reads the Fathers (Chrysostom, Gregory the
+Great, Augustine, Ambrose, Jerome, Bede and Hilary of Poitiers) with Andrewes,
+Keble, Newman, Pusey and Neale. On the fifteen remaining weekday psalm slots,
+**Traditional** keeps John Calvin while **Anglo-Catholic** reads Augustine,
+Neale and Littledale, Pusey, Horne, Andrewes and Newman.
 
 ## Which Reading is said
 
@@ -88,17 +92,18 @@ Each entry gives the day or the psalm it is read on, its title, and its author.
 
 | Author | Readings |
 | --- | --- |
-| St. Augustine | 36 |
+| St. Augustine | 42 |
 | John Calvin | 34 |
+| George Horne | 17 |
+| J. M. Neale and R. F. Littledale | 17 |
 | St. John Chrysostom | 16 |
 | St. Gregory the Great | 16 |
-| George Horne | 15 |
-| J. M. Neale and R. F. Littledale | 14 |
 | Martin Luther | 12 |
 | John Wesley | 9 |
-| John Keble | 7 |
-| St. Leo the Great, Lancelot Andrewes, and Edward Bouverie Pusey | 5 each |
-| St. Ambrose and John Henry Newman | 4 each |
+| John Keble and Edward Bouverie Pusey | 7 each |
+| Lancelot Andrewes | 6 |
+| St. Leo the Great and John Henry Newman | 5 each |
+| St. Ambrose | 4 |
 | St. Jerome, Hugh Latimer, and St. Bede the Venerable | 3 each |
 | St. Gregory of Nazianzus | 2 |
 | St. Cyril of Jerusalem, St. Peter Chrysologus, J. M. Neale, and St. Hilary of Poitiers | 1 each |
