@@ -64,8 +64,8 @@ card of its own, marked *Optional*.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Shorter office**: *Say the shorter office* | Off | Shortens the office only as the 1928 rubrics allow. See [The Shorter Office](The-Shorter-Office) |
-| *Before the Grace* (with the shorter office) | Reflection & prayers | **Nothing**, **Reflection**, or **Reflection & prayers** |
+| **Shorter office**: *Say the shorter office* | Off | A shorter daily form drawn from the 1928 office, joining what the rubrics allow with a few abridgments of this book. See [The Shorter Office](The-Shorter-Office) |
+| *Before the Grace* (with the shorter office) | Nothing | **Nothing**, **Reflection** or **Reflection & prayers** |
 | *Show rubrics* | On | Prints the directions of the Prayer Book, marked ¶, in their places |
 | *Full exhortation before the Confession* | On | Says the long exhortation, "Dearly beloved brethren". When it is off, the short bidding "Let us humbly confess our sins unto Almighty God" is said instead |
 | *Marian anthem after the third collect* | Off | Adds the anthem of the season to the Blessed Virgin. See [The Daily Office](The-Daily-Office#choices-within-the-office) |

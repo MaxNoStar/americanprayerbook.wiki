@@ -55,9 +55,10 @@ lists are said only when **The Prayers** are chosen there. On a day when the
 Litany or the Penitential Office is said instead, the lists are not used. See
 [The Litany and Other Prayers](The-Litany-and-Other-Prayers).
 
-In [the shorter office](The-Shorter-Office), the same two prayers, with the
-lists, are said before the Grace when **Reflection & prayers** is chosen, as it
-is at first.
+In [the shorter office](The-Shorter-Office), **Before the Grace** is set to
+**Nothing** by default. The same two prayers, with the lists, are said before
+the Grace when **Reflection & prayers** is chosen under **Before the Grace** in
+the settings.
 
 ## Privacy
 

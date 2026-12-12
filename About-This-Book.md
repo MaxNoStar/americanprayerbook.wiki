@@ -20,11 +20,12 @@ settings say the same.
 
 ## What it aims at
 
-- **The book as it stands.** The offices follow the 1928 book and its rubrics,
-  and the shorter office shortens them only as the rubrics allow. What is added
-  to the office, such as the devotional kalendar, the Readings and the Marian
-  anthems, may be turned off in the settings, and the rosary has a tab of its
-  own.
+- **The book as it stands.** The full offices follow the 1928 book and its
+  rubrics, and the shorter office offers an optional brief daily form drawn from
+  them, stating plainly what comes from the rubrics and what this book abridges.
+  What is added to the office, such as the devotional kalendar, the Readings and
+  the Marian anthems, may be turned off in the settings, and the rosary has a
+  tab of its own.
 - **Texts that are truly free.** Every text is in the public domain in the
   United States, and each is named, with its edition, in
   [The Texts and Their Sources](The-Texts-and-Their-Sources).

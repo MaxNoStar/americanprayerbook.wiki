@@ -26,13 +26,15 @@ the collect of the Sunday serves for the days that follow it. A red-letter day
 has its own title. See
 [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year).
 
-### There is no Absolution.
+### There is no Confession or Absolution.
 
-Either **Said by a lay reader** is on, and a collect is said in its place, or the
-shorter office is on, which passes from the Sentence to the Lord's Prayer. Both
-are in the settings. See
-[The Litany and Other Prayers](The-Litany-and-Other-Prayers#the-lay-reader) and
-[The Shorter Office](The-Shorter-Office).
+When **Say the shorter office** is on, the office passes from the Sentence to
+the opening versicles on every day, omitting the Exhortation, Confession and
+Absolution and deferring the Lord's Prayer until after the Creed. When only the
+Absolution is absent, **Said by a lay reader** is on, and a collect is said in
+its place. Both are in the settings. See
+[The Shorter Office](The-Shorter-Office) and
+[The Litany and Other Prayers](The-Litany-and-Other-Prayers#the-lay-reader).
 
 ### Only one psalm is given.
 

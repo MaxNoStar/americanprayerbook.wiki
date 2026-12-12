@@ -60,8 +60,9 @@ The 1928 Table of Fasts is kept, and the heading names the day.
 
 Ember Days and Rogation Days have their own collects. When a red-letter feast
 falls on an Ember Day, the Ember collect follows the feast's collect in place of
-the week's, followed by any seasonal collect. On a fast-day morning the
-shorter office keeps the Confession. See [The Shorter Office](The-Shorter-Office).
+the week's, followed by any seasonal collect. In
+[the shorter office](The-Shorter-Office), the Confession is omitted on fast-day
+mornings as on other days.
 
 ## Eves
 

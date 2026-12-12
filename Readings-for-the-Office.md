@@ -21,9 +21,9 @@ follows the lessons, has four choices.
 | **Evening** | At Evening Prayer |
 | **Both** | At both offices |
 
-The Reading stands after the Creed, under the heading *A Reading*. It is said in
-[the shorter office](The-Shorter-Office) as in the full one, and it is the same
-Reading in both.
+The Reading stands after the Creed, under the heading *A Reading*. It is omitted
+in [the shorter office](The-Shorter-Office), even when turned on in the
+settings.
 
 ## Reading tradition
 
