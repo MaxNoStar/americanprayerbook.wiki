@@ -113,6 +113,7 @@ Blue, Marble and Silver.
 | **Begin again** | Takes the place of **Next** at the last bead, and returns to the start |
 | **Go to** | In the rosaries of five decades, a list of the opening, each mystery and the close, for going straight to any of them |
 | **Start over** (the circular arrow at the top) | Returns to the first bead |
+| **Hide / Show options** (the arrow beside the gear) | Rolls up the form, mystery and **Go to** controls at the top of the page to leave more room for the beads; remembered on this device |
 
 The book remembers your place on this device for each form and set of mysteries
 so that a rosary may be prayed in parts through the day. Finishing the rosary or

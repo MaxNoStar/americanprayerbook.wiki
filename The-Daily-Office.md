@@ -15,8 +15,9 @@ lessons, psalms and collects already in their places.
 | **The title** | The name of the day. On a red-letter day it is the feast, such as Christmas Day; otherwise it is the name of the week, which on a weekday is the Sunday before. |
 | **The red lines beneath** | An eve, such as Christmas Eve; a saint of the devotional kalendar; and a fast, named **Ember Day**, **Rogation Day** or **Fast**. |
 | **The date** | Opens the kalendar for the month, where any day may be chosen, while the devotional kalendar is on, as it is at first. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year). |
-| **Previous day / Next day** | The arrows either side turn the day back or forward, for an office that was missed or one to be read ahead. |
+| **Previous day / Next day** | The arrows on either side of the date turn the day back or forward, for an office that was missed or one to be read ahead. |
 | **Morning Prayer / Evening Prayer** | Changes the office without changing the day. |
+| **Hide / Show options** | The arrow beside the gear rolls up the date and office controls to leave more room for reading, keeping the day, the office and the date in the top bar. Its state is remembered on this device. |
 | **Settings** | The button at the top right opens the settings. See [Settings](Settings). |
 
 <p>

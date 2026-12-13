@@ -8,7 +8,9 @@ confessions of the Reformation, and the Readings for the office.
 
 ## The four parts
 
-The row of buttons at the top of the tab moves between the four parts.
+The row of buttons at the top of the tab moves between the four parts. The arrow
+beside the gear rolls up this row and the row of Article numbers beneath it to
+leave more room for reading, and its state is remembered on this device.
 
 | Button | Title | What it holds |
 | --- | --- | --- |

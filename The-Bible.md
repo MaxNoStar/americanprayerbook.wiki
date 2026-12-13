@@ -16,9 +16,9 @@ The controls sit at the top of the page, in rows.
 | The second | **KJV** · **WEB** | The translation, for the Bible tab and for the office alike |
 | The third, in Daily lessons | **1928** · **1662** · **1871** | The table of lessons |
 
-On a phone the controls are folded away beneath the title, with a line that
-gives the date or the chapter and the translation. **Show** opens them, and
-**Hide** folds them again.
+The arrow beside the gear rolls up these rows on both phone and desktop, leaving
+the date or chapter and the translation in the title bar. Choosing it again
+brings the controls back, and its state is remembered on this device.
 
 ## Daily lessons
 
