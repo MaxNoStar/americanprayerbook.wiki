@@ -1,8 +1,8 @@
 # The Daily Office
 
-The Office tab holds Daily Morning Prayer and Daily Evening Prayer as the 1928
-book orders them, set out whole for the day, with the rubrics in red and the
-lessons, psalms and collects already in their places.
+The Office tab holds Daily Morning Prayer and Daily Evening Prayer from the 1928
+Prayer Book, laid out in full for the day with the rubrics in red and the
+lessons, psalms, and collects already in place.
 
 ![Morning Prayer for the Third Sunday in Advent](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office.png)
 
@@ -27,14 +27,14 @@ lessons, psalms and collects already in their places.
 
 ## Which office opens
 
-The Office tab opens on the office of the present hour: Morning Prayer from
-three in the morning, and Evening Prayer from four in the afternoon. **Until
-three in the morning it opens on the evening's office**, so that Evening Prayer
-said late is not taken for the next morning's.
+The Office tab opens straight to the office for the time of day: Morning Prayer
+from three in the morning, and Evening Prayer from four in the afternoon.
+**Until three in the morning it stays on Evening Prayer**, so late-night prayers
+aren't mistaken for the next morning.
 
-An office that is open is never changed while it is being read, even when
-midnight passes. It moves on to the office of the hour only when the Office tab
-is chosen again, or when the book is opened after an hour or more away.
+Once you open an office, it won't jump away while you're praying, even past
+midnight. It only moves on to the current hour when you tap the Office tab again
+or return after an hour or more away.
 
 ## The order of the office
 
@@ -64,8 +64,8 @@ Day are the Collect for Peace and the Collect for Aid against Perils.
 
 ## Choices within the office
 
-Where the book offers a choice, the choice is made in the office itself, by the
-buttons that stand above the place.
+Wherever the Prayer Book offers a choice, you make it right inside the office
+using the buttons above that section.
 
 ![The choice of canticle after the first lesson](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/canticle-choice.png)
 
@@ -152,13 +152,13 @@ Prayer on the eve of the feast takes the same collects in the same order. See
 
 ## The rubrics
 
-The rubrics, the directions printed in red, are shown by default, as they are in
-the book. They may be hidden under **Settings → Office text → Show rubrics**,
-leaving only what is said.
+The Prayer Book's directions (printed in red) are shown by default. You can hide
+them under **Settings → Office text → Show rubrics** to leave only the words you
+say.
 
 ## Tips
 
-- The lessons and psalms each have an **RSVP** button, which opens them one word at a time. See [One Word at a Time](One-Word-at-a-Time).
-- The size of the type is set under **Settings → Office text**, as Small, Medium or Large.
-- Where no priest is present, **Said by a lay reader** puts a collect in place of the Absolution. See [The Litany and Other Prayers](The-Litany-and-Other-Prayers#the-lay-reader).
-- For a shorter form on a busy day, see [The Shorter Office](The-Shorter-Office).
+- Every lesson and psalm has an **RSVP** button to read one word at a time. See [One Word at a Time](One-Word-at-a-Time).
+- You can pick Small, Medium, or Large text under **Settings → Office text**.
+- When no priest is present, **Said by a lay reader** replaces the Absolution with the lay collect. See [The Litany and Other Prayers](The-Litany-and-Other-Prayers#the-lay-reader).
+- Need a quicker office on a busy day? See [The Shorter Office](The-Shorter-Office).

@@ -1,26 +1,32 @@
 # The Daily Office
 
-Morning and Evening Prayer from the 1928 American Book of Common Prayer, in the
-browser. The book opens on the office of the present hour, with the lessons,
-psalms and collect of the day already in their places, and it keeps everything
-it needs on the device, so that it may be prayed without an internet connection.
+I made this app for all Anglicans, from Reformed to Anglo-Catholic, so you can
+pray Morning and Evening Prayer from the 1928 American Book of Common Prayer the
+way you actually pray. That's why there are so many options here: you can stick
+closely to the 1928 rubrics, or bring in Reformation confessions and Reformed
+readings on one side, or saints' days, hymns, Marian anthems, Anglo-Catholic
+readings, and the Rosary on the other.
+
+It opens straight to the office for the time of day, with the lessons, psalms,
+and collects already in place, and keeps everything on your device so you can
+pray without an internet connection.
 
 **[Open the Daily Office](https://maxnostar.github.io/americanprayerbook/)** · **[The source on GitHub](https://github.com/MaxNoStar/americanprayerbook)** · **[Report a problem](https://github.com/MaxNoStar/americanprayerbook/issues)**
 
 ![Morning Prayer for the Third Sunday in Advent, with St. Lucy named beneath the day](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office.png)
 
-This wiki explains every part of the book: how the office is ordered and what
-may be chosen within it, where the lessons and psalms come from, how the
-Church year is reckoned, what each setting does, and how the book is kept
-offline and brought up to date. The last pages are for anyone who would build
-it from source or ask where its texts were found.
+This wiki is the full reference for every part of the app: how the office is
+ordered and what choices you can make inside it, where the lessons and psalms
+come from, how the Church year is reckoned, what each setting does, and how
+offline saving and updates work. The last pages cover building from source and
+where every public-domain text came from.
 
 ## Start here
 
-1. Open the book at **[maxnostar.github.io/americanprayerbook](https://maxnostar.github.io/americanprayerbook/)**. On the first visit it opens on the Guide; afterwards it opens on the office of the hour.
-2. Add it to the Home Screen, so that it opens as an app of its own. [Getting Started](Getting-Started) gives the steps for each kind of device.
-3. Open **Settings → Offline** and choose **Save everything for offline**, so that the whole book is on the device before it is needed.
-4. Choose the Bible, the table of lessons and the psalms in **Settings**, or leave them as they are. The defaults follow the 1928 book.
+1. Open the app at **[maxnostar.github.io/americanprayerbook](https://maxnostar.github.io/americanprayerbook/)**. On your first visit it opens on the Guide; after that it opens straight to the office for the time of day.
+2. Add it to your Home Screen so it opens full-screen like a native app. [Getting Started](Getting-Started) has the steps for each device.
+3. Open **Settings → Offline** and tap **Save everything for offline** so the whole library works without a connection.
+4. Pick your Bible, lectionary, psalms, and optional additions in **Settings**, or keep the 1928 defaults.
 
 ## The parts of the book
 

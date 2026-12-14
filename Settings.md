@@ -1,33 +1,33 @@
 # Settings
 
-Every choice in the book is made in one panel, which slides in from the side.
-It is opened from the **Settings** button at the top of the office, the Bible,
-the Rosary and the Articles tab. Each choice takes effect at once, and is kept
-in this browser alone.
+Every preference lives in one side panel opened from the **Settings** gear at
+the top of the Office, Bible, Rosary, and Articles pages. I built this app for
+all Anglicans, from Reformed to Anglo-Catholic, so you can turn optional
+additions on or off to match how you pray. Every choice takes effect right away
+and stays in your browser alone.
 
 ![The settings panel](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings.png)
 
-The panel begins with **1928 office defaults**, followed by the lessons and
-psalms, two optional additions, the text of the office, the appearance, the
-offline copy, and the updates. At the foot is **Open the first-time guide**,
-which shows the guide again.
+The panel starts with **1928 office defaults**, followed by lessons and psalms,
+optional additions, office text, appearance and the Rosary, offline storage, and
+updates. At the bottom, **Open the first-time guide** reopens the Guide anytime.
 
 ## 1928 office defaults
 
-At the top of Settings are two buttons, **Lectionary psalter** and **30-day
-psalter**. Either one sets the office as the 1928 book orders it, and turns off
-the optional additions:
+At the top of Settings are two quick buttons, **Lectionary psalter** and
+**30-day psalter**. Either one resets your lessons, psalms, and propers to the
+full 1928 Prayer Book and turns off optional extras:
 
-- **Changed:** American (1945) daily lessons, the Coverdale Psalter (`1928 Prayer
-  Book`), 1928 propers with proper psalms on, the full office (shorter office
-  off), either the **Lectionary** or the **30-day** psalm cycle, and
-  **Devotional kalendar**, **A Reading**, **Hymns** and **Marian anthems**
+- **Changed:** American (1945) daily lessons, the 1928 Coverdale Psalter (`1928
+  Prayer Book`), 1928 propers with proper psalms on, the full office (shorter
+  office off), either the **Lectionary** or **30-day** psalm cycle, and
+  **Devotional kalendar**, **A Reading**, **Hymns**, and **Marian anthems**
   turned off.
-- **Left as they were:** the Bible, the Creed (Apostles' or Nicene), what
-  follows the third Collect (The Prayers, The Litany or the Penitential Office),
-  the exhortation, the rubrics, **Said by a lay reader**, the reading tradition,
-  the prayer lists, the appearance, the size of the type, the RSVP settings and
-  the Rosary settings (and the reminders on the Mac).
+- **Left as you left them:** your Bible, Creed (Apostles' or Nicene), what
+  follows the third Collect (The Prayers, The Litany, or the Penitential
+  Office), the exhortation, rubrics, **Said by a lay reader**, reading
+  tradition, prayer lists, appearance, text size, RSVP settings, and Rosary
+  settings (plus Mac reminders).
 
 ## Lessons and psalms
 
@@ -54,9 +54,9 @@ card of its own, marked *Optional*.
 
 | Setting | Choices | Default | What it does |
 | --- | --- | --- | --- |
-| **Devotional kalendar** | Off · On | On | Remembers the saints of the East and the West, the old English black-letter days, and the Reformers and martyrs, each with the collect an older book has left for the saint, or else the common collect. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
-| **A Reading** | Off · Morning · Evening · Both | Off | A passage from the Fathers, the Reformers or the English divines, read after the Creed. See [Readings for the Office](Readings-for-the-Office) |
-| **Reading tradition** (when A Reading is on) | Traditional · Anglo-Catholic | Traditional | Traditional keeps the Fathers with the Reformers and the classic High Church divines on Sundays and holy days, and keeps Calvin among the weekday psalm commentaries. Anglo-Catholic keeps the Fathers with the Caroline and Oxford divines on Sundays and holy days, and replaces Calvin's weekday psalm commentaries with the Fathers and High Church divines while sharing the rest |
+| **Devotional kalendar** | Off · On | On | Remembers saints from across East and West, the old English black-letter days, and the martyrs and leaders of the English Reformation, with a collect for the day. See [The Kalendar and the Church Year](The-Kalendar-and-the-Church-Year) |
+| **A Reading** | Off · Morning · Evening · Both | Off | Adds a short passage from the Church Fathers, the Reformers, or the English divines after the Creed. See [Readings for the Office](Readings-for-the-Office) |
+| **Reading tradition** (when A Reading is on) | Traditional · Anglo-Catholic | Traditional | Traditional blends the Fathers with the Reformers and classic High Church divines (including Calvin on weekdays). Anglo-Catholic pairs the Fathers with Caroline and Oxford divines and uses Fathers and High Church commentators in place of Calvin on weekdays |
 
 ## The office
 
@@ -64,7 +64,7 @@ card of its own, marked *Optional*.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Shorter office**: *Say the shorter office* | Off | A shorter daily form drawn from the 1928 office, joining what the rubrics allow with a few abridgments of this book. See [The Shorter Office](The-Shorter-Office) |
+| **Shorter office**: *Say the shorter office* | Off | A briefer daily form built from the 1928 office, combining allowances from the 1928 rubrics with a few abridgments of our own. See [The Shorter Office](The-Shorter-Office) |
 | *Before the Grace* (with the shorter office) | Nothing | **Nothing**, **Reflection** or **Reflection & prayers** |
 | *Show rubrics* | On | Prints the directions of the Prayer Book, marked ¶, in their places |
 | *Full exhortation before the Confession* | On | Says the long exhortation, "Dearly beloved brethren". When it is off, the short bidding "Let us humbly confess our sins unto Almighty God" is said instead |
@@ -90,22 +90,21 @@ Under these are the **Prayer lists**, *Those for whom prayers are desired* and
 | *Bead finish* (when 3D beads is chosen) | Marble · Solid · Wood · Pearl | Marble | Marble swirls the chosen color with white veins; Solid is smooth stone, Wood is carved grain, and Pearl has a soft satin sheen |
 | *Cross and chain* (when 3D beads is chosen) | Silver · Brass | Silver | The metal of the cross, crucifix, centerpiece medal, bead caps and chain |
 
-Below these, three short notes say what the book is, what becomes of the
-preferences, and under what licenses the fonts, the code and the texts are
-given. See [Privacy](Privacy) and [About This Book](About-This-Book).
+Below these sit three short notes covering the app's purpose and disclaimer,
+privacy, and font/code/text licenses. See [Privacy](Privacy) and
+[About This Book](About-This-Book).
 
 ![The settings panel in the dark](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings-dark.png)
 
 ## Offline and updates
 
-The last two parts of the panel save the whole book for use without a
-connection, and look for a new version of it. Both are described in
-[Offline and Updates](Offline-and-Updates).
+The last two sections let you save the entire library for offline prayer and
+check for new versions. See [Offline and Updates](Offline-and-Updates).
 
 ## Choices made in the office itself
 
-Two choices are not in the panel, but are made on the page of the office, at
-the place where they apply. Each is remembered in the same way.
+Two choices live right inside the office where they're prayed, and both are
+remembered just like Settings.
 
 | Choice | Where | Default |
 | --- | --- | --- |

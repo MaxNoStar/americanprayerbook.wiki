@@ -1,26 +1,25 @@
 # The Shorter Office
 
-The shorter office is a brief daily form of Morning and Evening Prayer drawn
-from the 1928 book. Much of what it shortens comes directly from the 1928
-rubrics, and the rest is abridged by this book to keep a single, quiet rhythm
-from the opening Sentence to the Grace.
+The shorter office is a briefer daily form of Morning and Evening Prayer built
+from the 1928 book. It combines allowances printed in the 1928 rubrics with a
+few abridgments of our own to keep a quiet, manageable rhythm from the opening
+Sentence to the Grace.
 
 ![Morning Prayer in the shorter office, passing from the Sentence to the opening versicles](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-short.png)
 
 ## Turning it on
 
-In the settings, under **Shorter office**, tick **Say the shorter office**. A
-second choice then appears beneath it, **Before the Grace**, which is described
-below. The setting applies to both offices until it is turned off again.
+In Settings under **Shorter office**, check **Say the shorter office**. A second
+option, **Before the Grace**, appears beneath it (described below). It applies
+to both Morning and Evening Prayer until you turn it off again.
 
 ## What it keeps
 
-The settings sum it up: the shorter office "keeps the Sentence, the opening
-versicles, the Venite in the morning, one psalm, one lesson with a short
-canticle, the Creed, the Lord's Prayer, two suffrages, the Collect of the Day
-with the Collect for Grace or for Aid against Perils, and the Grace. The
-Reading, the devotional kalendar's collect, the hymns and the Marian anthem are
-omitted."
+In short, it keeps the Sentence, opening versicles, Venite in the morning, one
+psalm, one lesson and short canticle, the Creed, the Lord's Prayer, two
+suffrages, two collects, and the Grace, while skipping the Confession and
+optional extras (the Reading, devotional kalendar collect, hymns, and Marian
+anthem).
 
 | Part | In the full office | In the shorter office |
 | --- | --- | --- |
@@ -107,14 +106,10 @@ When **Reflection & prayers** is chosen, the names and intentions in the
 
 ## Tips
 
-- The shorter office is a setting, not a separate office, so the same link
-  opens the full or the shorter form according to the setting.
-- With **Show rubrics** on, the 1928 rubrics that apply are printed in their
-  places: passing to the opening versicles, omitting a lesson at Evening
-  Prayer, saying the Lord's Prayer after the Creed and ending before the
-  closing prayers.
-- The chosen Bible, table of lessons, psalm cycle and psalm text are used in
-  the shorter office as in the full one. The psalm said is always the first of
-  those appointed for the day.
-- When **Said by a lay reader** is on, the salutation after the Creed is "O
+- Shorter office is a setting rather than a separate page, so your usual Office
+  bookmarks open in whichever form you've chosen.
+- With **Show rubrics** on, the relevant 1928 rubrics still appear in place.
+- Your chosen Bible, lectionary, psalm cycle, and psalm text carry right over
+  (using the first psalm appointed for the day).
+- With **Said by a lay reader** on, the salutation after the Creed becomes "O
   Lord, hear our prayer. And let our cry come unto thee."

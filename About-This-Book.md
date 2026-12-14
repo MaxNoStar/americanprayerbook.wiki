@@ -1,11 +1,12 @@
 # About This Book
 
-The Daily Office is a companion to the Prayer Book: Morning and Evening Prayer
-according to the American Book of Common Prayer of 1928, with the Bible, the
-Hymnal of 1916, a rosary, the Articles of Religion, the Books of Homilies, the
-confessions of the Reformation, and readings from the Fathers, the Reformers
-and the English divines. It is free, it works offline, and it keeps everything
-on the device.
+I made The Daily Office for all Anglicans, from Reformed to Anglo-Catholic, as
+a dependable companion to the 1928 American Book of Common Prayer. Alongside
+Morning and Evening Prayer, it brings together the Bible with the Apocrypha, the
+Hymnal of 1916, three forms of the Rosary, the Articles of Religion, the Books
+of Homilies, six Reformation confessions, and 212 Readings from the Fathers, the
+Reformers, and the English divines. It's free, works offline, and keeps
+everything on your device.
 
 ![The first-time guide](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/guide.png)
 
@@ -20,19 +21,19 @@ settings say the same.
 
 ## What it aims at
 
-- **The book as it stands.** The full offices follow the 1928 book and its
-  rubrics, and the shorter office offers an optional brief daily form drawn from
-  them, stating plainly what comes from the rubrics and what this book abridges.
-  What is added to the office, such as the devotional kalendar, the Readings and
-  the Marian anthems, may be turned off in the settings, and the rosary has a
-  tab of its own.
-- **Texts that are truly free.** Every text is in the public domain in the
-  United States, and each is named, with its edition, in
+- **Built for all Anglicans.** Whether your practice is Reformed, classic Prayer
+  Book, High Church, or Anglo-Catholic, you can shape the app to fit how you
+  pray. The full offices follow the 1928 book and its rubrics (with a shorter
+  daily form when you need one), and every optional extra (the devotional
+  kalendar, hymns, Readings, and Marian anthems) can be turned on or off in
+  Settings, while the Rosary sits in its own tab.
+- **Public-domain texts.** Every text is in the public domain in the United
+  States, with its edition listed in
   [The Texts and Their Sources](The-Texts-and-Their-Sources).
-- **A quiet page.** No account, no advertising and no analytics. See
+- **Private and quiet.** No account, no advertising, and no analytics. See
   [Privacy](Privacy).
-- **Prayer without a connection.** Once saved, the whole book may be used with
-  no signal at all. See [Offline and Updates](Offline-and-Updates).
+- **Works offline.** Once saved, the entire library works with no signal at all.
+  See [Offline and Updates](Offline-and-Updates).
 
 ## The licenses
 
@@ -56,16 +57,15 @@ from a font service.
 
 ## Reporting a problem
 
-A slip in a text, a lesson on the wrong day, or anything that does not work as
-this wiki says, may be reported at the repository's
-[issues](https://github.com/MaxNoStar/americanprayerbook/issues). For a slip in
-a text, it helps to give the date, the office and the place, and the reading of
-a printed copy.
+If you spot a typo, a lesson on the wrong day, or anything that doesn't work as
+described here, please open an issue at the repository's
+[issues](https://github.com/MaxNoStar/americanprayerbook/issues) page. For a
+text slip, it helps to share the date, the office, and what a printed Prayer
+Book reads.
 
 ## Tips
 
-- The guide may be read again at any time, from **Open the first-time guide**
-  at the foot of the settings.
-- The notes on the liturgical questions met in making the book are in
-  `docs/liturgical-questions.md` in the repository, for those who wish to see
-  how a question of the rubrics was settled.
+- You can revisit the Guide anytime from the **Guide** tab or **Open the
+  first-time guide** at the bottom of Settings.
+- Detailed rubric notes and decisions live in `docs/liturgical-questions.md` in
+  the repository if you'd like to see how specific questions were handled.

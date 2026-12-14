@@ -1,11 +1,12 @@
 # Readings for the Office
 
-A Reading is a passage from the Fathers, the Reformers or the English divines,
-read after the Creed, as in the Office of Readings. It is not part of the 1928
-book, and so it is off until it is chosen in the settings. There are 212
-Readings: 137 homilies on the Gospels of the 94 Sundays and holy days across
-two traditions, and 75 commentaries on the Psalms (45 shared, 15 Traditional
-from Calvin, and 15 Anglo-Catholic from the Fathers and High Church divines).
+A Reading adds a short passage from the Church Fathers, the Reformers, or the
+English divines after the Creed, much like the Office of Readings. Because it's
+an optional addition outside the 1928 Prayer Book, it starts off until you turn
+it on in Settings. The library holds 212 Readings: 137 Gospel homilies across
+the 94 Sundays and holy days in two traditions, and 75 psalm commentaries for
+weekdays (45 shared, 15 Traditional from Calvin, and 15 Anglo-Catholic from the
+Fathers and High Church divines).
 
 ![A Reading after the Creed](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/office-reading.png)
 
@@ -32,8 +33,8 @@ with two choices.
 
 | Choice | What is read |
 | --- | --- |
-| **Traditional** (the default) | The Fathers with the Reformers and the classic High Church divines on Sundays and holy days, and Calvin among the weekday psalm commentaries |
-| **Anglo-Catholic** | The Fathers with the Caroline and Oxford divines on Sundays and holy days, replacing Calvin's weekday psalm commentaries with the Fathers and High Church divines while sharing the rest |
+| **Traditional** (the default) | Blends the Fathers with the Reformers and classic High Church divines (including Calvin on weekdays) |
+| **Anglo-Catholic** | Pairs the Fathers with Caroline and Oxford divines, using Fathers and High Church commentators in place of Calvin on weekdays |
 
 Both traditions share 51 Gospel homilies (50 from the Church Fathers and
 Lancelot Andrewes on the Epiphany) and 45 weekday commentaries on the Psalms
@@ -121,10 +122,10 @@ Theology, the sermons of Keble, Newman, Pusey and Neale, and George Horne's
 
 ## Tips
 
-- The Readings are brought down when they are first read. To have them all
-  without a connection, use **Save everything for offline** in the settings.
-- Each Reading has its own address, such as
+- Readings download as you open them, or you can save the whole library upfront
+  under **Settings → Offline → Save everything for offline**.
+- Every Reading has a direct URL you can bookmark, like
   `…/americanprayerbook/readings/luther-advent-2` for Luther's sermon on the
-  Second Sunday in Advent, which may be bookmarked.
-- A Reading is an addition to the office, and is printed under its own heading
-  so that it is not mistaken for a part of the 1928 book.
+  Second Sunday in Advent.
+- Each Reading appears under its own heading so it stays clearly distinct from
+  the 1928 Prayer Book text itself.

@@ -1,19 +1,20 @@
 # Getting Started
 
-The Daily Office is a web page that behaves like an app. It needs no account
-and no download from a store: open it once, add it to the Home Screen, save it
-for offline use, and it is ready to be prayed anywhere.
+The Daily Office runs in your browser and works like an app. You don't need an
+account or an app store download: open it once, add it to your Home Screen, save
+it for offline use, and you're ready to pray anywhere.
 
 ![The Guide, which opens on the first visit](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/guide.png)
 
-## The first visit
+## Your first visit
 
 Open **[maxnostar.github.io/americanprayerbook](https://maxnostar.github.io/americanprayerbook/)**.
 
-On the first visit the book opens on the **Guide**, "A companion to the Prayer
-Book", which explains the office, the Reading, the settings, the Bible, the
-Rosary and the Articles in a few pages. From then on it opens on the office of
-the present hour. The Guide is always there, under its own tab.
+On your first visit, the app opens to the **Guide** ("A companion to the Prayer
+Book") so you can see what's included and why there are options spanning the
+Anglican tradition from Reformed to Anglo-Catholic. After that, it opens
+straight to Morning or Evening Prayer for the time of day, and the Guide stays
+available under its own tab.
 
 ## The six tabs
 
@@ -59,27 +60,28 @@ offers **Add to Dock** in the File menu.
 
 ## Saving it for offline use
 
-Once the book has been opened, its prayers, psalter, kalendar and hymnal are
-already on the device. The Bible texts, the Homilies, the Confessions and the
-Readings come to about 13 MB more, and are kept as they are read.
+As soon as you open the app, the offices, psalter, kalendar, and hymnal are
+already saved on your device. The Bible, Homilies, Confessions, and Readings
+take about 13 MB more and save automatically as you read them.
 
-To have the whole book before it is needed, open **Settings**, go down to
-**Offline**, and choose **Save everything for offline**. When the
-button reads **Everything is saved**, the book may be prayed with no connection
-at all. See [Offline and Updates](Offline-and-Updates).
+To download everything upfront before you lose signal, open **Settings**, scroll
+to **Offline**, and tap **Save everything for offline**. Once it reads
+**Everything is saved**, the entire library works without an internet
+connection. See [Offline and Updates](Offline-and-Updates).
 
 ![The Offline section of the settings](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/settings-offline.png)
 
-## Choosing how the office is read
+## Setting up your office
 
-The defaults follow the 1928 book: the King James Version, the American table of
-lessons, the thirty-day Psalter in the Coverdale text, and the 1928 propers.
-Each may be changed in **Settings**, and each choice is kept in this browser
-alone. [Settings](Settings) describes them all, and [Lessons, Psalms and
-Propers](Lessons-Psalms-and-Propers) explains the tables.
+By default the app opens with the King James Version, the American lectionary,
+the 30-day Coverdale Psalter, and the 1928 propers. Because it's built for all
+Anglicans, from Reformed to Anglo-Catholic, you can customize everything in
+**Settings** (or reset to the 1928 Prayer Book in one tap with **1928 office
+defaults**). Every choice stays in your browser alone. See [Settings](Settings)
+and [Lessons, Psalms and Propers](Lessons-Psalms-and-Propers).
 
 ## Tips
 
-- When the book is revised there is no need to add it to the Home Screen again. It looks for a new version once a day and asks before loading it.
-- The address of any office may be kept as a bookmark or sent to someone else. `…/americanprayerbook/office/2026-12-25?o=mp` opens Morning Prayer on Christmas Day, and `?o=ep` Evening Prayer.
-- A phone left on the evening's office after midnight stays there until three in the morning, so that Evening Prayer said late is not taken for the next morning's.
+- When updates arrive, you don't need to re-add the app to your Home Screen. It checks once a day and asks before reloading.
+- You can bookmark or share any date and office directly: `…/americanprayerbook/office/2026-12-25?o=mp` opens Morning Prayer on Christmas Day, and `?o=ep` opens Evening Prayer.
+- Until three in the morning the app still opens on Evening Prayer, so late-night prayers aren't mistaken for the next morning.

@@ -1,10 +1,9 @@
 # The Rosary
 
-The **Rosary** tab leads through a rosary one bead at a time, with the prayer
-for each bead and three-dimensional beads that move and may be handled on
-screen (or the classic flat layout, chosen in Settings). There are three forms:
-the Anglican rosary of thirty-three beads, and two forms of the rosary of five
-decades.
+The **Rosary** tab walks you through a rosary bead by bead with interactive 3D
+beads on screen (or the classic flat layout, if you prefer it in Settings). You
+can pray three forms: the 33-bead Anglican rosary and two five-decade forms
+(Pre-Trent and Trent).
 
 ![The Anglican rosary, in its first week](https://raw.githubusercontent.com/MaxNoStar/americanprayerbook/main/docs/screenshots/rosary-anglican.png)
 
@@ -79,26 +78,23 @@ When the tab is opened, the set follows the day of the week.
 
 Any other set may be chosen at any time.
 
-## Three-dimensional beads and classic layout
+## 3D beads and classic layout
 
-By default the Rosary shows a three-dimensional model of the beads: an Anglican
-rosary with a cross, invitatory bead, four cruciform beads and four weeks of
-seven, or a five-decade rosary with a crucifix, five-bead pendant, centerpiece
-medal and five decades. Moving from the tenth Hail Mary of a decade to the next
-large bead passes through the Glory be and the Fatima prayer on the chain space
-between them, and either the glowing chain space or the large bead ahead may be
-tapped to continue. Choosing any Our Father bead directly begins at that
-mystery, and any bead may be dragged to move the strand on screen; dragging the
-background tilts the rosary gently. On a phone, the prayer sits inside the ring
-when it fits or opens in a sheet when tapped, and pinching or using the zoom
-button glides the prayer to the top and follows each bead along the strand.
+By default, the Rosary renders in interactive 3D: an Anglican rosary (cross,
+invitatory bead, four cruciforms, and four weeks of seven) or a five-decade
+rosary (crucifix, pendant, centerpiece medal, and five decades). Stepping from
+the tenth Hail Mary to the next large bead moves through the Glory be and
+Fatima prayer on the chain between them, and tapping any Our Father bead jumps
+straight to that mystery. Drag any bead to handle the strand, or drag the
+background to tilt it. On a phone, the prayer sits inside the loop when it fits
+or opens in a modal when tapped, and zooming in glides the prayer to the top and
+tracks each bead along the strand.
 
-Under **Rosary** in [Settings](Settings), the display may be switched between
-**3D beads** and **Classic** (the flat layout). When **3D beads** is chosen,
-Settings also chooses **Bead color** (Blue, Ivory, Garnet, Violet, Forest,
-Walnut, Obsidian or Rose), **Bead finish** (Marble swirled with white, Solid,
-Wood or Pearl), and **Cross and chain** (Silver or Brass). The defaults are
-Blue, Marble and Silver.
+Under **Rosary** in [Settings](Settings), you can switch between **3D beads**
+and **Classic** (flat layout), and customize **Bead color** (Blue, Ivory,
+Garnet, Violet, Forest, Walnut, Obsidian, or Rose), **Bead finish** (Marble,
+Solid, Wood, or Pearl), and **Cross and chain** (Silver or Brass). Defaults are
+Blue, Marble, and Silver.
 
 ## Moving through the beads
 
@@ -115,10 +111,10 @@ Blue, Marble and Silver.
 | **Start over** (the circular arrow at the top) | Returns to the first bead |
 | **Hide / Show options** (the arrow beside the gear) | Rolls up the form, mystery and **Go to** controls at the top of the page to leave more room for the beads; remembered on this device |
 
-The book remembers your place on this device for each form and set of mysteries
-so that a rosary may be prayed in parts through the day. Finishing the rosary or
-choosing **Start over** clears that place, and on a new day the tab opens on
-that day's mysteries.
+The app remembers your place on your device for each form and mystery set so you
+can pray a rosary in parts throughout the day. Finishing the rosary or tapping
+**Start over** clears your saved spot, and on a new day the tab opens to that
+day's mysteries.
 
 ## Keys
 
